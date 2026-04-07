@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="apitests.CreateTicketAPITest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-07T15:01:25.056Z" hostname="Alfi-MacBook.local" time="1.276">
+  <properties/>
+  <testcase name="createTicket" classname="apitests.CreateTicketAPITest" time="1.276"/>
+  <system-out><![CDATA[Response: {"name":"Test Ticket","job":"QA Automation","id":"96","createdAt":"2026-04-07T15:01:26.337Z","_meta":{"powered_by":"ReqRes","docs_url":"https://app.reqres.in/documentation","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://app.reqres.in/examples/notes-app","variant":"v1_b","message":"This is a read-only demo endpoint. Sign up to create your own collections with full CRUD and auth.","cta":{"label":"Get started","url":"https://app.reqres.in/upgrade"},"context":"legacy_success"}}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
