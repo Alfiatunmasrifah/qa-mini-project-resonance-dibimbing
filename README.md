@@ -1,0 +1,1 @@
+# qa-mini-project-resonance-dibimbing
